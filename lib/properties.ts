@@ -1,49 +1,76 @@
 import type { Property } from "./types";
 
 export const properties: Property[] = [
-
- 
   {
-    id: 1,
-
-    reference: "AYB-003",
-
-    slug: "casa-piscina-fagajesto",
-
-    title: "Casa con piscina y vistas en Fagajesto",
-
-    city: "Gáldar",
-
-    address: "Fagajesto",
-
+    id: 113235057,
+    reference: "113235057",
+    slug: "casa-terreno-barranquillo-frio",
+    title: "Casa con terreno en Barranquillo Frío",
+    city: "Santa María de Guía",
+    address: "Barranquillo Frío",
     type: "chalet",
-
     operation: "sale",
-
     featured: true,
-
     status: "available",
-
-    price: 320000,
-
-    bedrooms: 3,
-    bathrooms: 1,
-    area: 131,
-    garage: 1,
-
-    image: "/images/home3/home3-1.jpg",
-
+    price: 263375,
+    bedrooms: 5,
+    bathrooms: 2,
+    area: 198,
+    image: "/images/home1/1.1.jpeg",
     images: [
-      "/images/home3/home3-1.jpg",
-      "/images/home3/home3-2.jpg",
-      "/images/home3/home3-3.jpg",
-      "/images/home3/home3-4.jpg",
-      "/images/home3/home3-5.jpg",
-      "/images/home3/home3-6.jpg",
+      "/images/home1/1.1.jpeg",
+      "/images/home1/1.2.jpeg",
+      "/images/home1/1.3.jpeg",
+      "/images/home1/1.4.jpeg",
+      "/images/home1/1.5.jpeg",
     ],
-
     description:
-      "Vivienda con piscina privada situada en Fagajesto, Gáldar, sobre una parcela de aproximadamente 3.400 m². Dispone de tres dormitorios, cocina equipada, salón-comedor, jardín, zona de barbacoa y aparcamiento. Ideal como residencia o inversión vacacional.",
+      "Vivienda con terreno privado en Barranquillo Frío, Santa María de Guía, en un entorno tranquilo con vistas a la montaña y al mar. La propiedad cuenta con una parcela de 5.900 m² y una vivienda de 198 m² construidos, distribuida en dos plantas con posibilidad de crear dos viviendas independientes. Dispone de cinco dormitorios, dos baños, cocinas, salones, terraza, azotea y cuarto de lavado. Incluye garajes, cuarto de herramientas, cueva y pozo. Necesita reformas y actualización. Situada a unos diez minutos de Santa María de Guía.",
+  },
+  {
+    id: 113272422,
+    reference: "113272422",
+    slug: "solar-los-quintanas-galdar",
+    title: "Solar urbano en Los Quintanas",
+    city: "Gáldar",
+    address: "Los Quintanas",
+    type: "solar",
+    operation: "sale",
+    featured: true,
+    status: "available",
+    price: 46420,
+    area: 110,
+    image: "/images/home2/2.1.jpeg",
+    images: ["/images/home2/2.1.jpeg", "/images/home2/2.2.jpeg"],
+    description:
+      "Solar urbano de 110 m² en Los Quintanas, Gáldar, con uso residencial unifamiliar y posibilidad de construir hasta dos plantas. Cuenta con licencia urbanística de obras concedida y proyecto de ejecución redactado por arquitecto. Dispone de acceso rodado y se encuentra cerca de servicios y conexiones, a unos diez minutos de Gáldar y Agaete.",
+  },
+  {
+    id: 113169262,
+    reference: "113169262",
+    slug: "piso-marmolejos-galdar",
+    title: "Amplio piso en Marmolejos",
+    city: "Gáldar",
+    address: "Marmolejos",
+    type: "piso",
+    operation: "sale",
+    featured: true,
+    status: "available",
+    price: 232305,
+    bedrooms: 4,
+    bathrooms: 1,
+    area: 160,
+    image: "/images/home3/3.1.jpeg",
+    images: [
+      "/images/home3/3.1.jpeg",
+      "/images/home3/3.2.jpeg",
+      "/images/home3/3.3.jpeg",
+      "/images/home3/3.4.jpeg",
+      "/images/home3/3.5.jpeg",
+      "/images/home3/3.6.jpeg",
+    ],
+    description:
+      "Amplia vivienda de 160 m² construidos situada en Marmolejos, Gáldar, junto a la carretera general. Cuenta con cuatro dormitorios, cocina, dos salones, balcón, baño y patio interior. Dispone también de garaje, un pequeño terreno y acceso a una azotea transitable con cuarto de lavado. El edificio necesita mejoras.",
   },
   {
     id: 2,

@@ -5,6 +5,7 @@ import LegalLinks from "./components/legal/LegalLinks";
 export const metadata: Metadata = {
   title: "AY&BRA Inmobiliaria",
   description: "Asesores inmobiliarios en Gran Canaria.",
+  icons: { icon: "/images/logo.png" },
 };
 
 export default function RootLayout({

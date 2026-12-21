@@ -147,7 +147,7 @@ export default function PropertyInfo({
 
                   <span className="text-sm uppercase tracking-[0.22em] text-neutral-500">
 
-                    Construidos
+                    {property.type === "solar" || property.type === "terreno" ? "Parcela" : "Construidos"}
 
                   </span>
 
